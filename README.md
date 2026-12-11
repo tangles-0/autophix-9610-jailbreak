@@ -1,15 +1,15 @@
 ## What dis?
 
-Getting custom firmware — ultimately **Doom** — running on an **Autophix 9610
+Getting custom firmware (ultimately a **Doom** port) running on an **Autophix 9610
 (DM100)** VW/Audi OBD scan tool.
 
 The device is a 2.8" 320×240 scan tool built on an **STM32F103xE** with a
 32 MiB external SPI flash. Stock firmware is readout-protected (RDP-1) and its
 update image is encrypted, both of which have now been dealt with.
 
-## Status
+## Status - Jailbroken 🎉
 
-✅️ Jailbroken 🎉
+![image](./test-sketch/PXL_20261211_112939995.jpg)
 
 ## Summary
 
