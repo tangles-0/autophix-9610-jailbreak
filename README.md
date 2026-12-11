@@ -83,10 +83,10 @@ key    : 92aa853f246a26f37d413d1cf6338d01
 - The key is identical across DM100 and DM300, consistent with the project's
   expectation that one extraction unlocks the whole product line.
 
-What this enables: encrypt a custom firmware as `McuCode.bin` with this key and
-flash it through the **vendor USB bootloader** (`openphix-tool update`) — no RDP
-clearing, no mass erase, bootloader preserved. The non-destructive way to run
-custom code on a locked unit.
+Proven end-to-end: a custom firmware encrypted as `McuCode.bin` with
+this key flashes through the **vendor USB bootloader** (`openphix-tool update`) and
+boots with no RDP clearing and no mass erase, bootloader preserved. The non-destructive
+way to run custom code on a locked unit.
 
 ## Hardware map
 
