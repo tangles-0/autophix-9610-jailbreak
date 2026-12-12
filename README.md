@@ -1,15 +1,21 @@
 ## What dis?
 
-Getting custom firmware (ultimately a **Doom** port) running on an **Autophix 9610
-(DM100)** VW/Audi OBD scan tool.
+Getting custom firmware — and ultimately a **Doom** port — running on an **Autophix 9610
+(DM100)** VW/Audi OBD scan tool. **Both done: it runs Doom.**
 
 The device is a 2.8" 320×240 scan tool built on an **STM32F103xE** with a
 32 MiB external SPI flash. Stock firmware is readout-protected (RDP-1) and its
 update image is encrypted, both of which have now been dealt with.
 
-## Status - Jailbroken 🎉
+## Status - Jailbroken 🎉 and running Doom
 
 ![image](./test-sketch/PXL_20261211_112939995.jpg)
+
+Full-screen Doom (Freedoom E1), with sound and the full keypad, booting from our own firmware
+in internal flash with game data on the NOR — all through the stock bootloader, non-destructively.
+The flashable image and the how-to are in **[`doom/`](./doom/)**.
+
+![image](./doom/PXL_20261212_025714722.jpg)
 
 ## Summary
 
